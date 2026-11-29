@@ -147,7 +147,7 @@ const L = [
     'Sem IA, você mesmo escreve os passos na fase <b>Como</b> da tarefa.'],
   ['remedios', 'Remédios e avisos', 'Remédios e água', 'remedios', 'Nenhum horário esquecido.', [
     'Abra <b>Remédios</b> na barra de baixo e cadastre nome e horários.',
-    'Na hora, o aviso chega com <b>Tomei</b> e <b>Lembrar em 15 min</b>.',
+    'Na hora, o aviso chega com <b>Feito</b> e <b>Lembrar em 15 min</b>.',
     'Se não marcar, ele avisa de novo 30 minutos depois.',
     'Marcou antes da hora? Aquele não toca naquele dia. O próximo fica fixo na barra até você marcar.'],
     'Com a agenda conectada, ele avisa para levar o remédio quando você vai estar fora no horário.'],
@@ -161,7 +161,7 @@ const L = [
     'Menu ☰ › Ajustes › <b>Tocar no silencioso</b>.',
     'Ligue o que deve tocar: remédios e água; tarefas, lembretes e rotinas; fim do foco.',
     'Ajuste o <b>Volume de alarme</b> no controle ou no − e +. Ao soltar, toca 2 segundos para você ouvir. Depois, <b>Testar remédio</b>.',
-    'Vários avisos na mesma hora tocam um som só. Para calar: <b>Parar o som</b> na notificação, abrir o app ou <b>Tomei</b>.'],
+    'Vários avisos na mesma hora tocam um som só. Para calar: <b>Parar o som</b> na notificação, abrir o app ou <b>Feito</b>.'],
     'Ele toca pelo volume de alarme, que é o mesmo do despertador. Seu modo silencioso continua igual.'],
   ['dormir', 'Remédios e avisos', 'Horário de dormir', 'dormir', 'Nada toca depois que a higiene do sono começa.', [
     'Menu ☰ › Ajustes › <b>Tocar no silencioso</b> › <b>Horário de dormir</b>.',
@@ -250,7 +250,7 @@ const L = [
   ['widgets', 'Mais', 'Widgets na tela inicial', 'widgets', 'O dia num olhar, sem abrir o app.', [
     'Segure um espaço vazio da tela inicial › <b>Widgets</b> › <b>TDAH na Vida Real</b> e arraste o que quiser.',
     '<b>Hoje</b> mostra o próximo item, o progresso, a água e os hábitos. <b>Atalhos</b>: Anotar, Falar, Colar e Foco 25.',
-    '<b>Próximo remédio</b> tem o botão <b>Tomei</b>. <b>Água</b> tem a barra da meta e o <b>+ copo</b>.',
+    '<b>Próximo remédio</b> diz se é <b>Agora</b>, <b>Atrasado</b> ou <b>Hoje às</b> tal hora, com o botão <b>Feito</b>. <b>Hoje</b> também lista o que vem <b>Depois</b>. <b>Água</b> tem a barra da meta e o <b>+ copo</b>.',
     'Os botões abrem o app e já fazem a ação.'],
     'Os widgets se atualizam quando você mexe no app e, sozinhos, a cada 30 minutos.'],
   ['receber', 'Mais', 'Receber do WhatsApp', 'recebido', 'Mensagem importante? Manda para o app.', [
@@ -273,17 +273,17 @@ const L = [
 ];
 const ALT = {
   'boas-vindas': 'Primeira tela do app: Vamos configurar, com os botões Começar, Já tenho um arquivo de perfil ou backup e Pular por agora',
-  hoje: 'Tela Hoje: card Próximo com Água ao longo do dia, atalhos, humor Calmo e o Meu dia com Remédios e água 1/7, água 0,3 de 2,45 L, Hábitos 1/2, Semana e as 3 prioridades',
+  hoje: 'Tela Hoje: card Próximo com Água ao longo do dia e o botão Feito, resumo da manhã, atalhos, humor Calmo e o Meu dia com Remédios e água 1/7, água 0,3 de 2,45 L, Hábitos 1/2, Semana e as 3 prioridades',
   'adicionar-ao-dia': 'Folha Adicionar ao dia com o campo do que fazer, a opção Uma das 3 prioridades e a escolha de manhã, tarde ou noite',
   humor: 'Humor Calmo aberto, com a frase do dia, a energia e as carinhas da semana',
   captura: 'Captura mágica com “dentista sexta 15h no centro” e as etiquetas de dia, local e categoria',
   'quando-onde': 'Card Quando e onde da tarefa Academia, com data, horário, aviso e repetição semanal',
   matriz: 'Matriz de prioridades com as caixas Faz hoje, Agenda, Rápido ou repassa e Solta',
   'nova-tarefa-ia': 'Tarefa Declarar o imposto de renda fatiada pela IA em 6 passos com minutos',
-  remedios: 'Tela Remédios e água com 2 de 8 marcados e a lista por manhã, tarde e noite',
+  remedios: 'Tela Remédios e água com 1 de 3 feitos, a Vitamina D como próxima com o botão Feito e a lista por manhã, tarde e noite',
   agua: 'Remédios, card Água de hoje com 0,8 L de 4,6 L, aviso de treino às 18:00, plano automático de 10 copos de 400 mL a cada 1h35 e a lista de copos com os mL',
   dormir: 'Ajustes, Horário de dormir das 21:00 às 06:30, chave ligada e aviso de que a Melatonina das 22:30 vai aparecer sem tocar',
-  widgets: 'Ilustração da tela inicial com os widgets Hoje, Atalhos, Próximo remédio com Tomei e Água com mais 250 mL',
+  widgets: 'Ilustração da tela inicial com os widgets Hoje, Atalhos, Próximo remédio com Feito e Água com mais 250 mL',
   manha: 'Card Resumo da manhã no Hoje: 2 compromissos, 3 remédios, treino às 18:00, com a agenda, a meta de água, os hábitos e o botão Montar meu dia com a IA',
   compras: 'Lista de compras com banana e pão integral, botão Mandar a lista, botão O que eu como? e café no carrinho',
   'foto-ia': 'Assistente com a foto da geladeira e a resposta: o que reconheceu, 3 refeições e aveia e limão postos na lista de compras',
