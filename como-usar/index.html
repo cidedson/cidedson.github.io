@@ -109,6 +109,12 @@ const L = [
     'Marque também a energia: baixa, média ou alta.',
     'Esqueceu um dia? Toque em <b>Marcar o humor de ontem</b> ou em qualquer dia da <b>Sua semana</b> para marcar ou mudar.'],
     'Se vários dias seguidos aparecem pra baixo, o app sugere conversar com alguém de confiança.'],
+  ['manha', 'O seu dia', 'Resumo da manhã', 'manha', 'O dia inteiro num aviso, na hora de acordar.', [
+    'Na hora de acordar chega um aviso com o dia: compromissos, remédios, meta de água, treino, prazos, hábitos e compras.',
+    'No Hoje, até o meio-dia, o card <b>Resumo da manhã</b> mostra o mesmo. Toque em × para fechar.',
+    'Com a IA, <b>Montar meu dia com a IA</b> encaixa tudo em horários e sugere as 3 prioridades.',
+    'Em Ajustes, liga, desliga e escolhe o horário do aviso.'],
+    'O horário padrão é o fim do seu horário de dormir, a hora de acordar.'],
   ['anotar', 'Tarefas', 'Anotar do seu jeito', 'captura', 'Escreva ou fale como falaria com alguém.', [
     'Toque em <b>Anotar</b> no Hoje.',
     'Escreva ou dite: “dentista sexta 15h no centro”.',
@@ -163,6 +169,18 @@ const L = [
     'Nesse intervalo os avisos aparecem quietos, sem som nem vibração, e o “ainda não marcou” espera a manhã.',
     'O lembrete que abre a higiene do sono continua tocando. Se algum remédio cai no horário, o card avisa.'],
     'Precisa que um remédio da noite toque? Mude o horário dele para antes da higiene do sono.'],
+  ['compras', 'Compras e comida', 'Lista de compras', 'compras', 'Lembrou que acabou? Põe na lista na hora.', [
+    'Menu ☰ › <b>Compras</b>. Escreva vários itens separados por vírgula: “ovos, frango, banana”.',
+    'No mercado, toque no círculo e o item vai para <b>No carrinho</b>.',
+    '<b>Mandar a lista</b> envia pelo WhatsApp para quem vai comprar.',
+    'Também dá para falar com o assistente: “acabou o café”.'],
+    '“ovos (12)” e “ovos” contam como o mesmo item, sem duplicar.'],
+  ['comida', 'Compras e comida', 'O que eu como?', 'foto-ia', 'Foto da geladeira, três ideias de refeição.', [
+    'Em <b>Compras</b> ou nas sugestões do assistente, toque em <b>O que eu como?</b> e tire a foto da geladeira ou da despensa.',
+    'A IA diz o que reconheceu com certeza e o que ficou em dúvida.',
+    'Sugere 3 refeições rápidas, dentro das metas que estiverem no seu resumo.',
+    'O que falta comprar vai direto para a lista.'],
+    'Precisa do assistente de IA ligado. A foto é reduzida antes de sair do celular.'],
   ['foco', 'Foco', 'Bloco de foco', 'foco', '25 minutos numa coisa só.', [
     'Toque em <b>Foco 25</b> no Hoje, ou no relógio ao lado de uma prioridade.',
     'A tela mostra só o passo atual. Ideia boa no meio? <b>Estacionar uma ideia</b>.',
@@ -229,6 +247,12 @@ const L = [
     'Ou use os atalhos: <b>Planeja meu dia</b>, <b>Estou travado</b>, <b>Fatia uma tarefa</b>, <b>Fecha meu dia</b>.',
     'Ele cria tarefas, lembretes e ideias e diz em uma linha o que fez.'],
     'Em Ajustes dá para escolher o tom: direto, encorajador ou bem-humorado.'],
+  ['receber', 'Mais', 'Receber do WhatsApp', 'recebido', 'Mensagem importante? Manda para o app.', [
+    'No WhatsApp ou em outro app, segure a mensagem e toque em <b>Compartilhar</b> › <b>TDAH na Vida Real</b>.',
+    '<b>A IA organiza</b> decide se vira tarefa, lembrete com data, compra ou compromisso.',
+    'Sem IA, escolha: <b>Tarefa</b>, <b>Compras</b> (uma linha por item) ou <b>Ideia</b>.',
+    'Foto também vale: “O que eu como com isso?” ou uma pergunta sua sobre a foto.'],
+    'Nada sai do celular até você escolher uma opção com a IA.'],
   ['compartilhar', 'Mais', 'Mandar tarefa para alguém', 'recebida', 'Tarefa já fatiada, direto no celular da outra pessoa.', [
     'Abra a tarefa e toque em <b>Compartilhar</b>.',
     'Vai um link pelo WhatsApp.',
@@ -253,6 +277,10 @@ const ALT = {
   remedios: 'Tela Remédios e água com 2 de 8 marcados e a lista por manhã, tarde e noite',
   agua: 'Remédios, card Água de hoje com 0,8 L de 4,6 L, aviso de treino às 18:00, plano automático de 10 copos de 400 mL a cada 1h35 e a lista de copos com os mL',
   dormir: 'Ajustes, Horário de dormir das 21:00 às 06:30, chave ligada e aviso de que a Melatonina das 22:30 vai aparecer sem tocar',
+  manha: 'Card Resumo da manhã no Hoje: 2 compromissos, 3 remédios, treino às 18:00, com a agenda, a meta de água, os hábitos e o botão Montar meu dia com a IA',
+  compras: 'Lista de compras com banana e pão integral, botão Mandar a lista, botão O que eu como? e café no carrinho',
+  'foto-ia': 'Assistente com a foto da geladeira e a resposta: o que reconheceu, 3 refeições e aveia e limão postos na lista de compras',
+  recebido: 'Folha Recebido com uma mensagem do WhatsApp sobre reunião amanhã às 9h e os botões A IA organiza, Tarefa, Compras e Ideia',
   habitos: 'Tela Hábitos: Academia 5x por semana, 4 de 5 nesta semana, 2 semanas seguidas; Alongar todo dia, 4 dias seguidos, com o calendário de novembro pintado nos dias feitos',
   silencioso: 'Ajustes, card Tocar no silencioso com remédios e lembretes ligados, o controle do volume de alarme em 71% com os botões menos e mais, e o botão Ouvir o alarme neste volume',
   foco: 'Bloco de foco com 24:58 restantes e o passo atual da tarefa',
@@ -284,7 +312,7 @@ function index() {
   const started = Object.keys(seen).length > 0;
   let i = 0;
   const chaps = chapters.map(c => `<section class="chap"><h2>${c}</h2><div class="list">${L.filter(l => l[1] === c).map(l => { i = L.indexOf(l) + 1; return `<a href="#${l[0]}" class="${seen[l[0]] ? 'seen' : ''}"><span class="n">${seen[l[0]] ? '✓' : i}</span><span class="t">${l[2]}</span><span class="arr">›</span></a>`; }).join('')}</div></section>`).join('');
-  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.3</p><h1>Como usar o TDAH na Vida Real</h1>
+  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.4</p><h1>Como usar o TDAH na Vida Real</h1>
     <p>${L.length} lições curtas, uns 10 minutos. Cada uma mostra a tela e o passo a passo. Dá para parar e voltar depois: o tutorial lembra onde você parou.</p>
     <div class="go"><a class="btn light" href="#${(next || L[0])[0]}">${started && next ? 'Continuar de onde parei' : 'Começar o tutorial'}</a><a class="btn ghost" href="https://github.com/cidedson/tdah-vida-real/releases/latest">Baixar o app</a></div></div></header>
     <main class="wrap"><div class="chaps">${chaps}</div>
