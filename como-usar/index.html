@@ -253,6 +253,12 @@ const L = [
     '<b>Próximo remédio</b> mostra só os itens do tipo Remédio e diz se é <b>Agora</b>, <b>Atrasado</b> ou <b>Hoje às</b> tal hora, com o botão <b>Feito</b>. <b>Hoje</b> também lista o que vem <b>Depois</b>. <b>Água</b> tem a barra da meta e o <b>+ copo</b>.',
     'Os botões abrem o app e já fazem a ação.'],
     'Os widgets se atualizam quando você mexe no app e, sozinhos, a cada 30 minutos.'],
+  ['importa', 'Mais', 'Só o que importa', 'importa', 'Dezenas de avisos por dia? Veja só os que pedem algo de você.', [
+    'Abra <b>Só o que importa</b> (no Hoje ou no menu) e toque em <b>Dar acesso às notificações</b>. Ligue <b>TDAH na Vida Real</b> na lista.',
+    'Se a opção estiver cinza: <b>Abrir informações do app</b> › 3 pontinhos › <b>Permitir configurações restritas</b>, e tente de novo.',
+    'Quando você abrir a tela, aparecem até 5 grupos: quem está esperando resposta, códigos, entregas, contas e o que tem prazo. Promoção, curtida e grupo que não te chamou ficam de fora.',
+    'Em cada um: <b>Virar tarefa</b>, <b>Arquivar</b> ou toque para abrir o app de origem.'],
+    'Não manda aviso nem mostra número. O que você não viu some sozinho em até 3 dias. Tudo fica só no celular.'],
   ['receber', 'Mais', 'Receber do WhatsApp', 'recebido', 'Mensagem importante? Manda para o app.', [
     'No WhatsApp, segure a mensagem e toque em <b>Copiar</b>. (O WhatsApp não compartilha texto com outros apps.)',
     'No app, toque em <b>Anotar</b> › <b>Colar mensagem copiada</b>. Para uma lista de mercado, use <b>Colar lista</b> em Compras.',
@@ -283,6 +289,7 @@ const ALT = {
   remedios: 'Tela Remédios e água com 1 de 3 feitos, a Vitamina D como próxima com o botão Feito e a lista por manhã, tarde e noite',
   agua: 'Remédios, card Água de hoje com 0,8 L de 4,6 L, aviso de treino às 18:00, plano automático de 10 copos de 400 mL a cada 1h35 e a lista de copos com os mL',
   dormir: 'Ajustes, Horário de dormir das 21:00 às 06:30, chave ligada e aviso de que a Melatonina das 22:30 vai aparecer sem tocar',
+  importa: 'Tela Só o que importa com Itaú e código de verificação, Rita com 3 mensagens, grupo Trabalho que chamou pelo nome e Mercado Livre com o pacote na portaria, cada um com Virar tarefa e Arquivar',
   widgets: 'Ilustração da tela inicial com os widgets Hoje, Atalhos, Próximo remédio com Feito e Água com mais 250 mL',
   manha: 'Card Resumo da manhã no Hoje: 2 compromissos, 3 remédios, treino às 18:00, com a agenda, a meta de água, os hábitos e o botão Montar meu dia com a IA',
   compras: 'Lista de compras com banana e pão integral, botão Mandar a lista, botão O que eu como? e café no carrinho',
@@ -319,7 +326,7 @@ function index() {
   const started = Object.keys(seen).length > 0;
   let i = 0;
   const chaps = chapters.map(c => `<section class="chap"><h2>${c}</h2><div class="list">${L.filter(l => l[1] === c).map(l => { i = L.indexOf(l) + 1; return `<a href="#${l[0]}" class="${seen[l[0]] ? 'seen' : ''}"><span class="n">${seen[l[0]] ? '✓' : i}</span><span class="t">${l[2]}</span><span class="arr">›</span></a>`; }).join('')}</div></section>`).join('');
-  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.5</p><h1>Como usar o TDAH na Vida Real</h1>
+  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.6</p><h1>Como usar o TDAH na Vida Real</h1>
     <p>${L.length} lições curtas, uns 10 minutos. Cada uma mostra a tela e o passo a passo. Dá para parar e voltar depois: o tutorial lembra onde você parou.</p>
     <div class="go"><a class="btn light" href="#${(next || L[0])[0]}">${started && next ? 'Continuar de onde parei' : 'Começar o tutorial'}</a><a class="btn ghost" href="https://github.com/cidedson/tdah-vida-real/releases/latest">Baixar o app</a></div></div></header>
     <main class="wrap"><div class="chaps">${chaps}</div>
