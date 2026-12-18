@@ -92,7 +92,7 @@ const L = [
     'Depois o próprio app avisa quando sai versão nova e instala por cima, sem perder nada.'],
   ['hoje', 'O seu dia', 'A tela Hoje', 'hoje', 'Uma tela só com o que importa agora.', [
     'No topo, o card <b>Agora</b> mostra o remédio da vez ou a prioridade, já com o botão certo.',
-    'Logo abaixo ficam os atalhos: <b>Descarregar</b>, <b>Foco 25</b>, <b>Dia ruim</b> e <b>Anotar</b>.',
+    'Logo abaixo ficam os atalhos: <b>Descarregar</b> (fale tudo e vire tarefas), <b>Foco 25</b>, <b>Dia ruim</b> e <b>Anotar</b>.',
     'O <b>Meu dia</b> separa manhã, tarde e noite, com a agenda, as tarefas com horário e as 3 prioridades (★).',
     'No Meu dia, os atalhos <b>Remédios e água</b>, a água em litros, <b>Hábitos</b> e <b>Semana</b> mostram como está o dia.',
     'O resto (descarrego, corpo em dia, feito hoje, <b>Páginas anteriores</b>) fica em linhas que abrem quando você toca. Cada página antiga vem com um resumo do dia.'],
@@ -184,6 +184,7 @@ const L = [
   ['foco', 'Foco', 'Bloco de foco', 'foco', '25 minutos numa coisa só.', [
     'Toque em <b>Foco 25</b> no Hoje, ou no relógio ao lado de uma prioridade.',
     'A tela mostra só o passo atual. Ideia boa no meio? <b>Estacionar uma ideia</b>.',
+    'Quer som de fundo? Escolha <b>Chuva</b>, <b>Rio</b>, <b>Floresta</b> ou <b>Ruído marrom</b> antes de começar, ou troque durante o bloco. O volume fica logo abaixo.',
     'No fim toca o sino, mesmo com a tela apagada.',
     'Diga se terminou: o passo é marcado e o próximo aparece.'],
     'Durante o bloco a tela fica acesa e a barra de notificações mostra quanto falta. Dá para desligar em Ajustes › Bloco de foco.'],
@@ -192,6 +193,11 @@ const L = [
     'Para focar com alguém, toque em <b>Chamar alguém para focar junto</b>. Vai um convite pelo WhatsApp com o horário.',
     'Na metade do bloco o celular vibra, para você conferir se segue no mesmo.',
     'No fim, <b>Contar como foi</b> manda o resultado para a pessoa.']],
+  ['sons', 'Foco', 'Sons de fundo', 'foco-som', 'Chuva, rio, floresta ou ruído marrom.', [
+    'Na tela do Foco, em <b>Som de fundo</b>, toque num som para ouvir uns segundos.',
+    'Ele começa junto com o bloco, para na pausa e para no fim.',
+    'Durante o bloco, troque o som ou mude o volume no cartão <b>Som</b>, onde a Cuca põe o fone.'],
+    'Os sons são gerados no próprio celular: nada é baixado.'],
   ['ciclo', 'Foco', 'Ciclo de 4 blocos', 'foco-fim', 'O pomodoro clássico, sem precisar contar.', [
     'As bolinhas mostram em qual bloco você está, de 1 a 4.',
     'Depois de cada bloco: pausa de 5 minutos.',
@@ -214,23 +220,39 @@ const L = [
     'Apareceu algo a mais? <b>+ Incluir passo</b> põe um passo só nesta vez.',
     'Passou do tempo? Ele conta para cima, sem bronca. Com <b>Avançar sozinho</b>, vai para o próximo mesmo com o celular bloqueado.'],
     'Os minutos de cada passo mudam em <b>Editar esta rotina</b>.'],
-  ['habitos', 'Acompanhar', 'Hábitos com meta', 'habitos', 'Todo dia ou tantas vezes por semana, com sequência e mapa do mês.', [
+  ['habitos', 'Acompanhar', 'Hábitos com meta', 'habitos', 'Todo dia ou tantas vezes por semana, com ritmo e mapa do mês.', [
     'Menu ☰ › <b>Hábitos</b>. Escreva o hábito e toque em <b>+</b>.',
     'Escolha a meta: <b>Todo dia</b> ou <b>5x por semana</b>, por exemplo. Em <b>Lembretes</b>, ponha um ou mais horários.',
     'Fez? <b>Feito hoje</b>, ou o <b>Feito</b> no próprio aviso. Esqueceu de marcar ontem? Toque no dia na fileira da semana.',
     'Em <b>Mês</b>, o calendário mostra os dias feitos. Dá para marcar dias passados ali também.'],
-    'O aviso não chega no dia em que você já fez, nem depois de bater a meta da semana. Meta da semana batida vale +10 pontos.'],
+    'O aviso não chega no dia em que você já fez, nem depois de bater a meta da semana. Meta da semana batida vale +10 pontos. Em hábito de todo dia, até 2 dias seguidos de descanso não mudam o ritmo.'],
   ['semana', 'Acompanhar', 'Resumo da semana', 'semana', 'Olhar para trás sem julgamento.', [
     'Domingo às 19h chega o resumo: tarefas, prioridades, remédios, humor, tempo de foco e cada hábito com o quanto foi feito.',
     'Ele também fica no menu ☰ › <b>Semana</b>.',
     'Com a IA, <b>Resumo com a IA</b> comenta e sugere um ajuste pequeno.']],
   ['pontos', 'Acompanhar', 'Pontos e recompensas', 'pontos', 'Cada coisa feita conta.', [
     'Tarefa, passo, remédio, bloco de foco, rotina e hábito valem pontos.',
-    'Os pontos sobem de nível. Toque no troféu do topo para ver.',
+    'Os pontos sobem de nível. Toque na Cuca do topo para ver.',
     'Crie recompensas com preço, como “pedir uma pizza: 150”.',
     'Juntou moedas? <b>Resgatar</b>. Gastar não tira nível.',
     'Tarefa parada vale mais (na matriz aparece “vale 15 pts”). O <b>dia perfeito</b> vale +20; meta de água e meta da semana de um hábito valem +10.'],
-    'Um dia sem nada não quebra a sequência. Ninguém perde ponto.'],
+    'Descansar faz parte: até 2 dias seguidos sem nada não mudam o seu ritmo. Ninguém perde ponto, nível nem moeda.'],
+  ['cuca', 'Acompanhar', 'A Cuca e os cenários', 'cuca', 'Um cérebro fofinho que cresce com você.', [
+    'A <b>Cuca</b> fica no topo da tela Pontos. Toque no nome para trocar.',
+    'Ela cresce com o nível: ganha um broto no nível 3, um cachecol no 6 e estrelas no 10.',
+    'Em <b>Cenários</b>, a Floresta é de graça. Praia, Noite estrelada, Jardim e Espaço custam as mesmas moedas das recompensas.',
+    'Ela aparece comemorando quando você conclui algo, de fone no Foco e respirando junto em Respirar.'],
+    'A Cuca nunca fica triste nem cobra nada. À noite, ela dorme.'],
+  ['respirar', 'Acompanhar', 'Respirar', 'respirar', 'Um minuto para baixar o volume da cabeça.', [
+    'Menu ☰ › <b>Respirar</b>, ou <b>Respirar 1 minuto antes</b> na tela do Foco.',
+    'Escolha <b>Acalmar</b> (suspiro longo), <b>Focar</b> (caixa 4-4-4-4) ou <b>Desacelerar</b> (4-7-8), e 1, 3 ou 5 minutos.',
+    'A Cuca enche quando é para puxar o ar e esvazia quando é para soltar. O celular vibra de leve no ritmo.'],
+    'Uma respiração por dia vale +3 pontos. Dá para desligar a vibração na mesma tela.'],
+  ['despejar', 'Acompanhar', 'Descarregar a cabeça', 'despejar', 'Fala tudo, sem ordem. O app separa em tarefas.', [
+    'No Hoje, toque em <b>Descarregar</b>. Toque em <b>Falar</b> e solte tudo que está na cabeça, ou escreva.',
+    'Toque em <b>Organizar em tarefas</b>. Aparece a lista, com dia e horário quando você falou.',
+    'Desmarque o que não é tarefa e toque em <b>Adicionar</b>. Elas vão para Tarefas.'],
+    'Com a IA ligada, ela também fatia o que é grande em passos e separa as ideias. Sem a IA, o app separa frase por frase.'],
   ['buscar', 'Acompanhar', 'Buscar em tudo', 'busca', 'Lembra que anotou, mas não sabe onde?', [
     'Toque na lupa no topo do Hoje.',
     'Digite uma palavra: acha tarefas, passos, lembretes, ideias, remédios, dias anteriores, rotinas e o guia.',
@@ -305,7 +327,11 @@ const ALT = {
   calendario: 'Calendário dos próximos 7 dias com a consulta médica, tarefas com horário e a reunião de pais',
   'rotina-guiada': 'Rotina guiada no passo 3 de 8, com o disco de tempo, Pausar, Incluir passo, Voz e os próximos passos',
   semana: 'Resumo da semana: 2 tarefas concluídas, 9 de 21 das 3 do dia, 78% de remédios e água, humor da semana, 3h45 de foco e os hábitos Academia 5 de 5 e Alongar 4 de 7',
-  pontos: 'Tela Pontos e recompensas com nível 3, dias seguidos, moedas e recompensas',
+  pontos: 'Tela Pontos e recompensas com nível 3, dias no ritmo, moedas e recompensas',
+  cuca: 'Tela Pontos com a Cuca, um cérebro rosa com tênis de cores diferentes e cachecol, na praia; nome, fase 3 e os cenários Floresta, Praia e Noite estrelada',
+  respirar: 'Tela Respirar no modo Acalmar: a Cuca de olhos fechados dentro de um círculo, o texto Mais um pouquinho, o número 1 e faltam 00:56',
+  despejar: 'Tela Descarregar a cabeça com o texto falado e a lista Achei 4 tarefas, com dia e horário em duas delas, e o botão Adicionar 4 tarefas',
+  'foco-som': 'Bloco de foco com o cartão Som: a Cuca de fone, Chuva escolhida e o volume',
   busca: 'Busca por “agua” mostrando resultados em Rotinas e no Guia',
   'ia-chave': 'Ajustes do assistente de IA com o passo a passo para criar a chave do Gemini',
   assistente: 'Assistente organizando o descarrego: criou uma tarefa e guardou uma ideia',
@@ -326,7 +352,7 @@ function index() {
   const started = Object.keys(seen).length > 0;
   let i = 0;
   const chaps = chapters.map(c => `<section class="chap"><h2>${c}</h2><div class="list">${L.filter(l => l[1] === c).map(l => { i = L.indexOf(l) + 1; return `<a href="#${l[0]}" class="${seen[l[0]] ? 'seen' : ''}"><span class="n">${seen[l[0]] ? '✓' : i}</span><span class="t">${l[2]}</span><span class="arr">›</span></a>`; }).join('')}</div></section>`).join('');
-  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.6</p><h1>Como usar o TDAH na Vida Real</h1>
+  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.7</p><h1>Como usar o TDAH na Vida Real</h1>
     <p>${L.length} lições curtas, uns 10 minutos. Cada uma mostra a tela e o passo a passo. Dá para parar e voltar depois: o tutorial lembra onde você parou.</p>
     <div class="go"><a class="btn light" href="#${(next || L[0])[0]}">${started && next ? 'Continuar de onde parei' : 'Começar o tutorial'}</a><a class="btn ghost" href="https://github.com/cidedson/tdah-vida-real/releases/latest">Baixar o app</a></div></div></header>
     <main class="wrap"><div class="chaps">${chaps}</div>
