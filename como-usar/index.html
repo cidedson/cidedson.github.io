@@ -7,6 +7,7 @@
 <meta name="description" content="Tutorial guiado do app TDAH na Vida Real: 24 lições curtas, com a tela e o passo a passo de cada função.">
 <meta property="og:title" content="Como usar o TDAH na Vida Real">
 <meta property="og:description" content="Tutorial guiado: 24 lições curtas, com a tela e o passo a passo de cada função do app.">
+<link rel="icon" type="image/png" href="img/icone.png">
 <meta property="og:image" content="https://cidedson.github.io/como-usar/img/capa.png">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#1f5f5b">
@@ -91,10 +92,10 @@ const L = [
     'Nas permissões, permita <b>Notificações</b> e <b>Alarmes e lembretes</b>.'],
     'Depois o próprio app avisa quando sai versão nova e instala por cima, sem perder nada.'],
   ['hoje', 'O seu dia', 'A tela Hoje', 'hoje', 'Uma tela só com o que importa agora.', [
-    'No topo, o card <b>Agora</b> mostra o remédio da vez ou a prioridade, já com o botão certo.',
+    'No topo, a <b>Cuca</b> no cenário conta como está o dia (no estilo Aconchegante, o padrão). Logo abaixo, o card <b>Agora</b> mostra o remédio da vez ou a prioridade, já com o botão certo.',
     'Logo abaixo ficam os atalhos: <b>Descarregar</b> (fale tudo e vire tarefas), <b>Foco 25</b>, <b>Dia ruim</b> e <b>Anotar</b>.',
-    'O <b>Meu dia</b> separa manhã, tarde e noite, com a agenda, as tarefas com horário e as 3 prioridades (★).',
-    'No Meu dia, os atalhos <b>Remédios e água</b>, a água em litros, <b>Hábitos</b> e <b>Semana</b> mostram como está o dia.',
+    'O <b>Meu dia</b> separa manhã, tarde e noite, com a agenda, os remédios, os copos de água, as tarefas com horário e as 3 prioridades (★), tudo na ordem da hora. Marque o remédio ou o copo ali mesmo.',
+    'No Meu dia, os atalhos <b>Remédios</b>, a água em litros, <b>Hábitos</b> e <b>Semana</b> mostram como está o dia.',
     'O resto (descarrego, corpo em dia, feito hoje, <b>Páginas anteriores</b>) fica em linhas que abrem quando você toca. Cada página antiga vem com um resumo do dia.'],
     'A lupa e o seu nível ficam no canto de cima da tela.'],
   ['planejar', 'O seu dia', 'Planejar o dia e as 3 prioridades', 'adicionar-ao-dia', 'Três coisas importantes por dia. O resto é bônus.', [
@@ -145,17 +146,18 @@ const L = [
     'Confira e toque em <b>Aceitar</b>. Achou grosso? <b>Fatiar mais fino</b>.',
     'Travou num passo durante o foco? <b>Travei neste passo</b> quebra só ele.'],
     'Sem IA, você mesmo escreve os passos na fase <b>Como</b> da tarefa.'],
-  ['remedios', 'Remédios e avisos', 'Remédios e água', 'remedios', 'Nenhum horário esquecido.', [
-    'Abra <b>Remédios</b> na barra de baixo e cadastre nome e horários.',
+  ['remedios', 'Remédios e avisos', 'Remédios', 'remedios', 'Nenhum horário esquecido.', [
+    'Abra <b>Remédios</b> na barra de baixo e toque em <b>+</b> para cadastrar nome e horários. A água tem a tela dela, no menu ☰ › <b>Água</b>.',
     'Na hora, o aviso chega com <b>Feito</b> e <b>Lembrar em 15 min</b>.',
     'Se não marcar, ele avisa de novo 30 minutos depois.',
     'Marcou antes da hora? Aquele não toca naquele dia. O próximo fica fixo na barra até você marcar. Ela só muda quando você sai do app e algo mudou, então o relógio não vibra toda vez que você abre o app.'],
     'Com a agenda conectada, ele avisa para levar o remédio quando você vai estar fora no horário: no resumo da manhã, na linha <b>Levar</b> do Meu dia e numa notificação 1 hora antes do compromisso.'],
   ['agua', 'Remédios e avisos', 'Meta de água', 'agua', 'Quanto beber e quando, em mL.', [
-    'Em <b>Remédios</b>, no card <b>Água de hoje</b>, diga seu peso e se passa o dia sentado ou ativo. A meta sai sozinha: 30 ou 35 mL por kg.',
+    'Abra o menu ☰ › <b>Água</b> (ou toque na água em litros no Hoje). No card <b>Água de hoje</b>, diga seu peso e se passa o dia sentado ou ativo. A meta sai sozinha: 30 ou 35 mL por kg.',
     'Toque em <b>Distribuir pela meta</b>: o app espalha copos iguais da hora de acordar até antes da higiene do sono, perto de um a cada 1h30.',
     'Ligue <b>Vou à academia</b> e escolha dias, horário e duração. No dia de treino a meta sobe e chega o aviso da <b>Garrafa do treino</b> 30 min antes.',
-    'Marque cada copo no círculo. Bebeu fora do horário? <b>+ copo</b> ou <b>+ 500 mL</b>. Bateu a meta: confete e +10 pontos.'],
+    'Marque cada copo no círculo. Bebeu fora do horário? Toque no copo: <b>+ 200</b>, <b>+ 250</b>, <b>+ 300</b>, <b>+ 500</b> ou <b>+ 750 mL</b>, ou <b>Outro</b> para um tamanho seu. O último que você usou fica em destaque. Bateu a meta: confete e +10 pontos.',
+    'Quer outros copos? Em <b>Ajustar peso, dia a dia, copo e treino</b>, mude os <b>Botões de copo</b> (por exemplo, 150, 400, 1000).'],
     'Treino na agenda do celular com “academia” ou “treino” no nome? O app usa esse horário. Quem tem doença nos rins ou no coração segue o médico.'],
   ['silencioso', 'Remédios e avisos', 'Tocar mesmo no silencioso', 'silencioso', 'Para quem vive com o celular no vibrar.', [
     'Menu ☰ › Ajustes › <b>Tocar no silencioso</b>.',
@@ -188,11 +190,17 @@ const L = [
     'No fim toca o sino, mesmo com a tela apagada.',
     'Diga se terminou: o passo é marcado e o próximo aparece.'],
     'Durante o bloco a tela fica acesa e a barra de notificações mostra quanto falta. Dá para desligar em Ajustes › Bloco de foco.'],
-  ['disco', 'Foco', 'Tempo visual e focar junto', 'foco-disco', 'Enxergar o tempo e ter companhia ajudam a não desviar.', [
-    'Durante o bloco, toque em <b>Ver como disco (tempo visual)</b>: o vermelho vai diminuindo.',
+  ['disco', 'Foco', 'Disco de tempo e focar junto', 'foco-disco', 'Enxergar o tempo e ter companhia ajudam a não desviar.', [
+    'O bloco mostra um <b>disco de tempo</b>, como o Time Timer: o vermelho vai diminuindo até sumir. Prefere o anel? Toque em <b>Ver como anel</b>.',
     'Para focar com alguém, toque em <b>Chamar alguém para focar junto</b>. Vai um convite pelo WhatsApp com o horário.',
     'Na metade do bloco o celular vibra, para você conferir se segue no mesmo.',
     'No fim, <b>Contar como foi</b> manda o resultado para a pessoa.']],
+  ['passo5', 'Foco', 'Travou? Só 5 minutos', 'passo5', 'Começar é a parte difícil. O disco mostra o tempo e não cobra a tarefa.', [
+    'No Foco, toque em <b>Travado? Só o primeiro passo · 5 min</b>. Também tem no card Agora do Hoje e na tarefa (<b>Só 5 min neste passo</b>).',
+    'O disco vai diminuindo. A tela diz só uma coisa: começar.',
+    'Quando acaba, toca o sino e aparece <b>5 minutos passaram</b>.',
+    '<b>Seguir no foco 25 min</b>, <b>+10 min</b> ou <b>Parar aqui</b>: qualquer escolha vale.'],
+    'Não tem pergunta de "terminou?", aviso cobrando depois, número vermelho nem sequência. O aviso do fim fala só do tempo.'],
   ['sons', 'Foco', 'Sons de fundo', 'foco-som', 'Chuva, rio, floresta ou ruído marrom.', [
     'Na tela do Foco, em <b>Som de fundo</b>, toque num som para ouvir uns segundos.',
     'Ele começa junto com o bloco, para na pausa e para no fim.',
@@ -208,10 +216,10 @@ const L = [
     'O Android abre uma lista: ative o <b>TDAH na Vida Real</b> e volte para o app.',
     'Pronto: o bloco liga o Não perturbe e desliga sozinho no fim, mesmo com o app fechado.'],
     'Ligações e exceções do seu Não perturbe continuam valendo. Se ele já estava ligado, o app não mexe.'],
-  ['rotinas', 'Rotinas', 'Rotinas prontas', 'rotina-detalhe', 'Sete rotinas para não ter que decidir tudo de novo.', [
+  ['rotinas', 'Rotinas', 'Rotinas prontas', 'rotina-dias', 'Sete rotinas para não ter que decidir tudo de novo.', [
     'Abra <b>Rotinas</b> na barra de baixo e escolha uma: manhã, trabalho, foco, fim do expediente, noite, semana ou SOS.',
     'Marque os passos, ou use a <b>Versão mínima</b> em dia difícil.',
-    'Em <b>Lembrete diário</b>, escolha o horário.',
+    'Em <b>Lembrete</b>, escolha <b>Todo dia</b>, <b>Dias úteis</b>, <b>Fim de semana</b> ou um dia da semana, e o horário. A rotina do trabalho, por exemplo, só toca de segunda a sexta.',
     'No fim, toque em <b>Concluí a rotina</b>.']],
   ['guiada', 'Rotinas', 'Rotina guiada', 'rotina-guiada', 'Um passo por vez, com o tempo de cada um, e o app falando.', [
     'Na rotina, escolha se quer <b>Falar os passos</b> e <b>Avançar sozinho</b>, e toque em <b>Começar guiada</b>.',
@@ -224,7 +232,9 @@ const L = [
     'Menu ☰ › <b>Hábitos</b>. Escreva o hábito e toque em <b>+</b>.',
     'Escolha a meta: <b>Todo dia</b> ou <b>5x por semana</b>, por exemplo. Em <b>Lembretes</b>, ponha um ou mais horários.',
     'Fez? <b>Feito hoje</b>, ou o <b>Feito</b> no próprio aviso. Esqueceu de marcar ontem? Toque no dia na fileira da semana.',
-    'Em <b>Mês</b>, o calendário mostra os dias feitos. Dá para marcar dias passados ali também.'],
+    'Em <b>Mês</b>, o calendário mostra os dias feitos. Dá para marcar dias passados ali também.',
+    '<b>Marca sozinho:</b> concluiu "Treinar na academia" na agenda, numa tarefa ou nas prioridades? O hábito Academia é marcado. Em <b>Editar</b> dá para desligar ou escolher as palavras (por exemplo, "corrida, esteira").',
+    '<b>Virar hábito?</b> Se você faz a mesma coisa em 4 dos últimos 7 dias, o app sugere criar o hábito. <b>Agora não</b> some por 30 dias.'],
     'O aviso não chega no dia em que você já fez, nem depois de bater a meta da semana. Meta da semana batida vale +10 pontos. Em hábito de todo dia, até 2 dias seguidos de descanso não mudam o ritmo.'],
   ['semana', 'Acompanhar', 'Resumo da semana', 'semana', 'Olhar para trás sem julgamento.', [
     'Domingo às 19h chega o resumo: tarefas, prioridades, remédios, humor, tempo de foco e cada hábito com o quanto foi feito.',
@@ -292,8 +302,8 @@ const L = [
     'Vai um link pelo WhatsApp.',
     'Quem tem o app toca no link e a tarefa abre nele, pronta para entrar na matriz.'],
     'A tarefa vai dentro do próprio link. Nenhum servidor guarda nada.'],
-  ['ajustes', 'Mais', 'Deixar do seu jeito', 'hoje-escuro', 'Tema, categorias e backup.', [
-    'Ajustes › <b>Aparência</b>: claro, escuro ou automático.',
+  ['ajustes', 'Mais', 'Deixar do seu jeito', 'estilo', 'Estilo, tema, categorias e backup.', [
+    'Ajustes › <b>Aparência</b>: claro, escuro ou automático, e o <b>Estilo</b>: Aconchegante (o padrão, com a Cuca no topo do Hoje), Clássico, Colorido (cada área de uma cor) ou Noite (sempre escuro).',
     'Ajustes › <b>Categorias</b>: crie as suas e troque a cor.',
     'Ajustes › <b>Backup no Google Drive</b>: conecte uma vez e o app grava sozinho.',
     '<b>Configuração guiada</b>: refaça as perguntas quando quiser.'],
@@ -301,15 +311,15 @@ const L = [
 ];
 const ALT = {
   'boas-vindas': 'Primeira tela do app: Vamos configurar, com os botões Começar, Já tenho um arquivo de perfil ou backup e Pular por agora',
-  hoje: 'Tela Hoje: card Próximo com Água ao longo do dia e o botão Feito, resumo da manhã, atalhos, humor Calmo e o Meu dia com Remédios e água 1/7, água 0,3 de 2,45 L, Hábitos 1/2, Semana e as 3 prioridades',
+  hoje: 'Tela Hoje no estilo Aconchegante: a Cuca no cenário com o resumo do dia, o card Próximo com Água ao longo do dia e o botão Feito, o resumo da manhã e os atalhos',
   'adicionar-ao-dia': 'Folha Adicionar ao dia com o campo do que fazer, a opção Uma das 3 prioridades e a escolha de manhã, tarde ou noite',
   humor: 'Humor Calmo aberto, com a frase do dia, a energia e as carinhas da semana',
   captura: 'Captura mágica com “dentista sexta 15h no centro” e as etiquetas de dia, local e categoria',
   'quando-onde': 'Card Quando e onde da tarefa Academia, com data, horário, aviso e repetição semanal',
   matriz: 'Matriz de prioridades com as caixas Faz hoje, Agenda, Rápido ou repassa e Solta',
   'nova-tarefa-ia': 'Tarefa Declarar o imposto de renda fatiada pela IA em 6 passos com minutos',
-  remedios: 'Tela Remédios e água com 1 de 3 feitos, a Vitamina D como próxima com o botão Feito e a lista por manhã, tarde e noite',
-  agua: 'Remédios, card Água de hoje com 0,8 L de 4,6 L, aviso de treino às 18:00, plano automático de 10 copos de 400 mL a cada 1h35 e a lista de copos com os mL',
+  remedios: 'Tela Remédios com 1 de 3 feitos, a Vitamina D como próxima com Feito e Lembrar em 15 min, e a lista por manhã e tarde',
+  agua: 'Tela Água com 0,3 L de 2,8 L e os botões de copo de 200, 250, 300, 500 e 750 mL e Outro, com o de 250 mL em destaque',
   dormir: 'Ajustes, Horário de dormir das 21:00 às 06:30, chave ligada e aviso de que a Melatonina das 22:30 vai aparecer sem tocar',
   importa: 'Tela Só o que importa com Itaú e código de verificação, Rita com 3 mensagens, grupo Trabalho que chamou pelo nome e Mercado Livre com o pacote na portaria, cada um com Virar tarefa e Arquivar',
   widgets: 'Ilustração da tela inicial com os widgets Hoje, Atalhos, Próximo remédio com Feito e Água com mais 250 mL',
@@ -317,7 +327,7 @@ const ALT = {
   compras: 'Lista de compras com banana e pão integral, botão Mandar a lista, botão O que eu como? e café no carrinho',
   'foto-ia': 'Assistente com a foto da geladeira e a resposta: o que reconheceu, 3 refeições e aveia e limão postos na lista de compras',
   recebido: 'Folha Recebido com uma mensagem do WhatsApp sobre reunião amanhã às 9h e os botões A IA organiza, Tarefa, Compras e Ideia',
-  habitos: 'Tela Hábitos: Academia 5x por semana, 4 de 5 nesta semana, 2 semanas seguidas; Alongar todo dia, 4 dias seguidos, com o calendário de novembro pintado nos dias feitos',
+  habitos: 'Tela Hábitos com a sugestão Virar hábito? para Ler 10 páginas, feito em 5 dos últimos 7 dias, e os hábitos Academia e Alongar',
   silencioso: 'Ajustes, card Tocar no silencioso com remédios e lembretes ligados, o controle do volume de alarme em 71% com os botões menos e mais, e o botão Ouvir o alarme neste volume',
   foco: 'Bloco de foco com 24:58 restantes e o passo atual da tarefa',
   'foco-disco': 'Bloco de foco com o disco vermelho de tempo visual e a mensagem Focando junto',
@@ -337,6 +347,9 @@ const ALT = {
   assistente: 'Assistente organizando o descarrego: criou uma tarefa e guardou uma ideia',
   recebida: 'Tarefa recebida no celular, com os passos e o botão Adicionar às minhas tarefas',
   'hoje-escuro': 'Tela Hoje no tema escuro',
+  passo5: 'Primeiro passo de 5 minutos: o disco vermelho de tempo com 03:12 de 5 minutos e a frase Só começar, quando o disco acabar, você decide se segue',
+  'rotina-dias': 'Rotina Ignição do trabalho com os passos e o card Lembrete em Dias úteis às 08:30',
+  estilo: 'Ajustes, Aparência: tema automático, claro ou escuro e o Estilo com Clássico, Aconchegante marcado, Colorido e Noite',
 };
 const KEY = 'tutorial-vistas';
 let seen = {};
@@ -352,7 +365,7 @@ function index() {
   const started = Object.keys(seen).length > 0;
   let i = 0;
   const chaps = chapters.map(c => `<section class="chap"><h2>${c}</h2><div class="list">${L.filter(l => l[1] === c).map(l => { i = L.indexOf(l) + 1; return `<a href="#${l[0]}" class="${seen[l[0]] ? 'seen' : ''}"><span class="n">${seen[l[0]] ? '✓' : i}</span><span class="t">${l[2]}</span><span class="arr">›</span></a>`; }).join('')}</div></section>`).join('');
-  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.7</p><h1>Como usar o TDAH na Vida Real</h1>
+  app.innerHTML = `<header class="hero"><div class="wrap"><p class="eyebrow">Tutorial guiado · versão 2.8</p><h1>Como usar o TDAH na Vida Real</h1>
     <p>${L.length} lições curtas, uns 10 minutos. Cada uma mostra a tela e o passo a passo. Dá para parar e voltar depois: o tutorial lembra onde você parou.</p>
     <div class="go"><a class="btn light" href="#${(next || L[0])[0]}">${started && next ? 'Continuar de onde parei' : 'Começar o tutorial'}</a><a class="btn ghost" href="https://github.com/cidedson/tdah-vida-real/releases/latest">Baixar o app</a></div></div></header>
     <main class="wrap"><div class="chaps">${chaps}</div>
